@@ -1,0 +1,10 @@
+name: ara3962
+version: 0.1.0
+authors:
+  - allyxzs
+description: "First Sale Coach — hands-on coach for side income with weekly challenges and progress tracking (ARA 3962, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3962:
+    main: src/main.cr
