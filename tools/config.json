@@ -1,0 +1,33 @@
+{
+ "n": 3962,
+ "name": "First Sale Coach",
+ "function": "hands-on coach for side income with weekly challenges and progress tracking",
+ "palette": "#fde68a",
+ "layout": "split",
+ "port": 39620,
+ "defaults": [
+  200,
+  12.0,
+  6.0,
+  75.0
+ ],
+ "result": [
+  2400.0,
+  900.0,
+  50.0,
+  1500.0
+ ],
+ "inputs": [
+  "Weekly challenge amount",
+  "Weeks in the challenge",
+  "Weeks completed so far",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Challenge target total",
+  "Set aside so far",
+  "Adherence so far (%)",
+  "Still to go"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"#fde68a\"/><path d=\"M60 10 V26 M60 94 V110 M10 60 H26 M94 60 H110 M24 24 L36 36 M84 84 L96 96 M96 24 L84 36 M36 84 L24 96\" stroke=\"#fde68a\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
